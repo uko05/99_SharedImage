@@ -14,6 +14,10 @@
 // ===== キャラクターデータ =====
 export const starrailChars = [
 
+  { icon: "ナクシビト.png", path: "tyouwa",   element: "butsuri"  },
+  { icon: "ホタル2.png",    path: "syuen",    element: "hi"       },
+  { icon: "穹6.png",        path: "syuen",    element: "kaze"     },
+  { icon: "星6.png",        path: "syuen",    element: "kaze"     },
   { icon: "astra.png",      path: "tyouwa",   element: "ryoushi"  },
   { icon: "eren.png",       path: "kaimetsu", element: "koori"    },
   { icon: "aha.png",        path: "yuetu",    element: "ryoushi"  },
@@ -121,6 +125,7 @@ export const starrailChars = [
 
 // ===== バージョン画像データ (StarRailCheck用) =====
 export const starrailVersions = [
+  "4_8.png",
   "4_7.png",
   "4_6.png",
   "4_5.png",
