@@ -40,7 +40,7 @@ export const genshinChars = [
   { name: "レリル",           icon: "レリル.png",           element: null,       nation: null },
   { name: "ダインスレイヴ",   icon: "ダインスレイヴ.png",   element: null,       nation: null },
   { name: "アハウ",           icon: "アハウ.png",           element: null,       nation: "Natlan" },
-  { name: "ピンばあや",       icon: "ピンばあや.png",           element: null,       nation: "Liyue" },
+  { name: "ピンマ",           icon: "ピンマ.png",           element: "mizu",     nation: "Liyue", gender: "f", weapon: "", rarity: 5, body: "lady" },
   { name: "ダニカ",           icon: "ダニカ.png",           element: "kaminari", nation: "Snezhnaya", gender: "f", weapon: "claymore", rarity: 5, body: "lady" },
   { name: "ノイ",             icon: "ノイ.png",             element: null,       nation: "Snezhnaya" },
   { name: "ミティヤ",         icon: "ミティヤ.png",         element: "kaminari", nation: "Snezhnaya", gender: "m", weapon: "catalyst", rarity: 5, body: "boy" },
